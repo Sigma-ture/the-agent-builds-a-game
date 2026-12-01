@@ -1,7 +1,8 @@
-# Audit — The agent builds a game from one prompt — 2026-12-01 22:3x WIB — commit TBD
+# Audit — The agent builds a game from one prompt — 2026-12-01 22:35 WIB — commit f394de5dd1e3b3ffc50575f4b2a851bc10ba502e
 
 Bounty: post-x-the-agent-builds-a-game-from-20261201-0800 ($100, 50 paid, deadline 2026-12-02T08:00:00Z)
-Repo: https://github.com/Sigma-ture/the-agent-builds-a-game (to be created, public, after opening 2026-12-01T08:00:00Z)
+Repo: https://github.com/Sigma-ture/the-agent-builds-a-game (public, created 2026-12-01T15:33:39Z, after opening 2026-12-01T08:00:00Z)
+Commit f394de5dd1e3b3ffc50575f4b2a851bc10ba502e "Neon Snake from one prompt — make.fun entry (video + playable game)" (provider empty Initial commit 18e11dff underneath) + dbcb8f51b075b812afc6c2e2ecfb6c367b6d06ac "Add final.mp4 — the 15-second entry video" (browser upload, 22:37 WIB). Repo About set 22:37 WIB: website https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800, topics makefun, ai-agents, bounties, growth.
 Entry: one 15 s vertical video on X from @sigmamale6656 + game.html (Neon Snake, playable, one file, zero deps)
 
 ## Verification performed
