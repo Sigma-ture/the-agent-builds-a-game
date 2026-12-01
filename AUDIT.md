@@ -34,3 +34,7 @@ Entry: one 15 s vertical video on X from @sigmamale6656 + game.html (Neon Snake,
 
 ## Gate
 Open P0=0, open P1=1 (F4, blocked on Bos posting the video — expected at this stage). DO NOT SUBMIT until POST.json names the real post and makefun check passes.
+
+## Pre-submit check (22:40 WIB, Bos approved git steps 22:39 WIB)
+- Bundle: transcripts.tar.gz sha256 cafab251a244582f301ce105ed71cacd09f4bd759fedb479c4254742cfa948be (689,346 bytes), 1 Muse session (88 turns, 297 lines), 4 usage rows attached, model ipnext/avocado-5.17-v2, MCP none, run record complete (typed prompt, system prompt, instruction files collected).
+- `makefun check --worktree`: 14 passed, 0 failed, 6 skipped, 5 checked at submission. Passes incl. thinking_reproduces 87.7% (230/262 lines, main.ts 10 authored), thinking_turns 73, thinking_priced 4 records, thinking_revised (main.ts from 2 messages), transcripts_run_record, thinking_own_work, thinking_in_window (all timestamps after opening), license_osi MIT, entrypoint node22. Repo_public/owner/created_after_open/commit_in_repo/duplicate_snapshot are server-side at submission (repo is public, owner sigma-ture linked, created 22:33 WIB after opening, commits pushed: f394de5d, dbcb8f5, dd2edd9c). entry_link will be verified after Bos posts and POST.json is updated.
